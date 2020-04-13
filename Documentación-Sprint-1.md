@@ -16,7 +16,7 @@ El tiempo dedicado por cada grupo está entorno a la hora y media de trabajo en 
 
 **Historias de Usuario**
 
-**Historia 1: Reserva de habitación en guardería**
+**Historia 1: Reserva de habitación en guardería.**
 
 Como owner quiero poder reservar una habitación en la guardería para que mi mascota reciba los cuidados necesarios cuando yo no esté disponible.
 Escenario positivo: Que el sistema registre la reserva y almacene los datos, de forma que la reserva esté presente al momento de ingresar a mi mascota en la guardería.
@@ -37,14 +37,14 @@ Escenario positivo: Consultar información de una reserva de habitación y que s
 Escenario negativo: Consultar información de una reserva de habitación y no se muestre toda la información que debería o parte de ella.
 
 
-**Historia 4: Modificar reserva de habitación en guardería**
+**Historia 4: Modificar reserva de habitación en guardería.**
 
 Como owner quiero poder modificar mi reserva de habitación en la guardería para poder cambiar las características en caso de que haya cambiado de opinión o surja algún imprevisto.
 Escenario positivo: Que el sistema modifique y almacene correctamente los datos de la reserva.
 Escenario negativo: Que el sistema no modifique mi reserva y se mantengan los datos iniciales.
 
 
-**Historia 5: Consultar animales que tienen reservada una habitación**
+**Historia 5: Consultar animales que tienen reservada una habitación.**
 
 Como administrador, quiero poder consultar qué animales tienen reservada una habitación para tener un registro de las reservas que se han realizado.
 Escenario positivo: Acceder a los datos de las reservas y que estas muestren todas las reservas correspondientes a la consulta.
@@ -65,7 +65,7 @@ Escenario positivo: Cancelar una cita de peluquería y que esta se haya borrado 
 Escenario negativo: Cancelar la reserva de una habitación y que esta no se haya borrado de la base de datos.
 
 
-**Historia 8: Modificar una cita de la peluquería**
+**Historia 8: Modificar una cita de la peluquería.**
 
 Como owner, quiero poder modificar mi cita en la peluquería para que la reserva sea acorde a mis preferencias.
 Escenario positivo: Que el sistema modifique y almacene correctamente los datos de la reserva.
@@ -86,7 +86,7 @@ Escenario positivo: Teniendo una cita en peluquería, que el sistema me muestre 
 Escenario negativo: Teniendo una cita en peluquería, que el sistema no me la muestre, o me la muestre con fecha o mascota erróneos.  
 
 
-**Historia 11: Reserva de entrenamiento**
+**Historia 11: Reserva de entrenamiento.**
 
 Como owner, quiero poder reservar entrenamientos para poder entrenar a mi mascota en lugares especialmente diseñados para ello.
 Escenario positivo: Que el sistema permita la creación de un entrenamiento y el sistema almacene los datos correspondientes a la creación de este.
@@ -128,7 +128,7 @@ Escenario positivo: Rellenar el formulario con los datos del entrenador y que al
 Escenario negativo: Rellenar el formulario con los datos del entrenador y que al crearlo no se añada ala base de datos.
 
 
-**Historia 17: Consultar entrenadores**
+**Historia 17: Consultar entrenadores.**
 
 Como administrador, quiero listar los entrenadores para poder mostrar al público los datos de los entrenadores que están a su disposición.
 Escenario positivo: Acceder a los datos de los entrenadores y que el sistema los muestre de forma correcta.
@@ -142,7 +142,7 @@ Escenario positivo: Acceder a los datos de las reservas de entrenamientos y que 
 Escenario negativo: Que la consulta no acceda a las reservas de entrenamientos y por ello no se muestren.
 
 
-**Historia 19: Consultar citas que tiene un animal **
+**Historia 19: Consultar citas que tiene un animal.**
 
 Como owner, quiero poder consultar las citas de peluquería de una mascota para recopilar las citas asociadas al mismo.
 Escenario positivo: Consultar las citas que tiene un animal y mostrarlas de forma correcta.

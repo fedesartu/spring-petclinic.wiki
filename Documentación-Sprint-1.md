@@ -99,13 +99,14 @@ Como owner, quiero poder consultar información sobre la citas de mis animales p
 **Escenario negativo**: Consultar información de una cita de una mascota que no sea mía.
 
 
-**Historia 10: Consultar animales que tienen reservada una peluquería.**
+**Historia 10: Consultar animales que tienen reservada una cita en la peluquería.**
 
 Como administrador, quiero poder listar los animales que tienen cita en la peluquería para tener un registro de las citas que se han solicitado.
 
 **Escenario positivo**: Teniendo una cita en peluquería, que el sistema me muestre correctamente la mascota y horario de la cita.
 
-**Escenario negativo**: Teniendo una cita en peluquería, que el sistema no me la muestre, o me la muestre con fecha o mascota erróneos.  
+**Escenario negativo**: Listar todos los animales que tienen cita en la peluquería sin estar logueado como administrador.  
+
 
 
 **Historia 11: Reserva de entrenamiento.**
@@ -114,7 +115,7 @@ Como owner, quiero poder reservar entrenamientos para poder entrenar a mi mascot
 
 **Escenario positivo**: Que el sistema permita la creación de un entrenamiento y el sistema almacene los datos correspondientes a la creación de este.
 
-**Escenario negativo**: La aparente correcta creación de la reserva de una entrenamiento y que estos datos no sean almacenados en la base de datos.
+**Escenario negativo**: Que la reserva sea para una fecha pasada.
 
 
 **Historia 12: Cancelación de una reserva de entrenamiento.**
@@ -123,7 +124,7 @@ Como owner, quiero poder cancelar una reserva de entrenamiento para dejar la res
 
 **Escenario positivo**: Cancelar la reserva de una pista y que esta se haya borrado de la base de datos.
 
-**Escenario negativo**: Cancelar la reserva de una pista y que esta no se haya borrado de la base de datos.
+**Escenario negativo**: Cancelar la reserva de una pista con menos de una hora de antelación.
 
 
 **Historia 13: Actualizar reserva de un entrenamiento.**
@@ -132,7 +133,7 @@ Como owner, quiero poder actualizar un entrenamiento para poder cambiar la pista
 
 **Escenario positivo**: Actualizar un entrenamiento y que los cambios se hayan realizado correctamente.
 
-**Escenario negativo**: Actualizar un entrenamiento y que los cambios no se hayan realizado correctamente.
+**Escenario negativo**: Actualizar un entrenamiento asignado a otro owner.
 
 
 **Historia 14: Consultar las reservas de entrenamientos de mis mascotas.**
@@ -141,61 +142,109 @@ Como owner, quiero poder consultar qué reservas tengo hechas con mis animales  
 
 **Escenario positivo**: Acceder a los datos de mis reservas de entrenamientos y que estas muestren los datos correspondientes a la consulta.
 
-**Escenario negativo**: Que la consulta no acceda a mis reservas de entrenamientos y por lo tanto no se muestren correctamente los datos.
+**Escenario negativo**: Que un owner pueda acceder a la consulta de un cuidador.
 
 
-**Historia 15: Asignar entrenador.**
+**Historia 15: Creación de un entrenador.**
 
-Como owner, quiero poder seleccionar el entrenador que quiero que entrene a mi mascota para poder elegir así el entrenador que más me convenga.
-
-**Escenario positivo**: Contratar un entrenador y que la reserva de dicho entrenador se guarde en la base de datos.
-
-**Escenario negativo**: Contratar un entrenador y que la reserva de dicho entrenador no se guarde en la base de datos.
-
-
-**Historia 16: Creación de un entrenador.**
-
-Como administrador, quiero poder añadir nuevos entrenadores para poder tener guardados los entrenadores entrenadores contratado.
+Como administrador, quiero poder añadir nuevos entrenadores para poder tener guardados los entrenadores contratados.
 
 **Escenario positivo**: Rellenar el formulario con los datos del entrenador y que al crearlo se añada a la base de datos.
 
-**Escenario negativo**: Rellenar el formulario con los datos del entrenador y que al crearlo no se añada ala base de datos.
+**Escenario negativo**: Crear un entrenador con datos inválidos, por ejemplo, crear un entrenador con un nombre vacío.
 
 
-**Historia 17: Consultar entrenadores.**
+**Historia 16: Consultar entrenadores.**
 
 Como administrador, quiero listar los entrenadores para poder mostrar al público los datos de los entrenadores que están a su disposición.
 
 **Escenario positivo**: Acceder a los datos de los entrenadores y que el sistema los muestre de forma correcta.
 
-**Escenario negativo**: Que la consulta no acceda al listado de las reservas o que no muestre todos los datos correspondientes a la misma.
+**Escenario negativo**: Que un usuario que no sea administrador acceda a dicha consulta.
 
 
-**Historia 18: Consultar las reservas de entrenamiento de mis mascotas.**
+**Historia 17: Consultar las reservas de entrenamiento de mis mascotas.**
 
 Como administrador, quiero poder consultar qué reservas de entrenamientos se han hecho  para tener un registro de las reservas de entrenamientos que se han realizado.
 
 **Escenario positivo**: Acceder a los datos de las reservas de entrenamientos y que se muestren los datos correctamente.
 
-**Escenario negativo**: Que la consulta no acceda a las reservas de entrenamientos y por ello no se muestren.
+**Escenario negativo**: Consultar las reservas y que se observen las reservas que fueron canceladas u eliminadas.
 
 
-**Historia 19: Consultar citas que tiene un animal.**
+**Historia 18: Consultar citas que tiene un animal.**
 
 Como owner, quiero poder consultar las citas de peluquería de una mascota para recopilar las citas asociadas al mismo.
 
 **Escenario positivo**: Consultar las citas que tiene un animal y mostrarlas de forma correcta.
 
-**Escenario negativo**: Que la consulta acceda a las citas de otro animal.
+**Escenario negativo**: Intentar consultar las citas de una mascota de un owner distinto.
 
 
-**Historia 20: Listar entrenamientos que tiene un entrenador.**
+**Historia 19: Listar entrenamientos que tiene un entrenador.**
 
 Como admin, quiero poder listar todos los entrenamientos que tiene un entrenador para tener información sobre las actividades de los entrenadores y su carga de trabajo
 
 **Escenario positivo**: Listar los entrenamientos que tiene un entrenador y que se muestren todos.
 
-**Escenario negativo**: Listar todos los entrenamientos que tiene un entrenador y no aparezcan los entrenamientos pasados.
+**Escenario negativo**:  Listar todos los entrenamientos sin tener rol de administrador.
+
+
+**Historia 20: Listar valoraciones.**
+
+Como usuario del sistema, quiero poder listar las valoraciones hechas por los owners que han utilizado algún servicio para ver las opiniones de éstos sobre ellos.
+
+**Escenario positivo**: Listar las valoraciones y que se muestren todas. 
+
+**Escenario negativo**: No se nos ocurre un caso negativo aquí, lo máximo sería que un usuario no registrado intentara listar las valoraciones pero pensamos que tambien debería ser capaz de listarlas.
+
+
+**Historia 21: Valorar un servicio.**
+
+Como owner, quiero poder valorar los servicios que presta el pet clinic para que el resto de usuarios puedan conocer mi experiencia.
+
+**Escenario positivo**: Hacer una valoración y que se guarde correctamente en el sistema. 
+
+**Escenario negativo**: Hacer una valoración sin estar registrado.
+
+
+**Historia 22: Borrar valoraciones.**
+
+Como administrador, quiero poder borrar las valoraciones para evitar que haya valoraciones ofensivas en el sistema.
+
+**Escenario positivo**: Borrar una valoración y que desaparezca del sistema. 
+
+**Escenario negativo**: Borrar una valoración estando registrado como owner o sin registrar.
+
+
+**Historia 23: Crear un cuidador.**
+
+Como administrador, quiero poder crear cuidadores para guardar los cuidadores que contratemos.
+
+**Escenario positivo**: Cuando el administrador rellena el formulario del cuidador con los datos del empleado y añadiendo si es peluquero o no, se crea la entidad cuidador con esos datos.
+
+**Escenario negativo**: Que el administrador meta un DNI no válido.
+
+
+**Historia 24: Consultar cuidadores.**
+
+Como administrador, quiero poder consultar los cuidadores para observar los cuidadores disponibles en el sistema.
+
+**Escenario positivo**: Que se listen todos los cuidadores.
+
+**Escenario negativo**: Que un usuario no administrador liste los cuidadores.
+
+
+**Historia 25: Borrar cuidadores.**
+
+Como administrador, quiero poder borrar a un cuidador para que cuidadores que ya no trabajan en la clínica puedan ser eliminados del sistema.
+
+**Escenario positivo**: Un administrador elimina a un cuidador que no tiene reservas futuras pendientes, y este es eliminado correctamente.
+
+**Escenario negativo**: Un usuario no administrador intenta eliminar a un cuidador y el sistema le deja saber que esa acción no le está permitida.
+
+**Escenario negativo**: Un administrador intenta eliminar a un cuidador que tiene una o más reservas futuras pendientes, y el sistema le deja saber que debe modificar o eliminar esas reservas antes de poder eliminar al cuidador.
+
 
 
 Entidades

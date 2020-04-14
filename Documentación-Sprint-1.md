@@ -22,7 +22,7 @@ Como owner quiero poder reservar una habitación en la guardería para que mi ma
 
 **Escenario positivo**: Que el sistema registre la reserva y almacene los datos, de forma que la reserva esté presente al momento de ingresar a mi mascota en la guardería.
 
-**Escenario negativo**: Que el sistema aparente el registro de la reserva, pero al momento de ingresar a mi mascota a la guardería, la reserva no exista.
+**Escenario negativo**: Que el sistema registre una reserva con datos no válidos.
 
 
 **Historia 2: Cancelación de reserva de habitaciones de animales.**
@@ -31,7 +31,7 @@ Como owner, quiero poder cancelar la reserva de habitación de mi mascota para q
 
 **Escenario positivo**: Cancelar la reserva de una habitación y que esta se haya borrado de la base de datos.
 
-**Escenario negativo**:Cancelar la reserva de una habitación y que esta no se haya borrado de la base de datos.
+**Escenario negativo**: Que un owner cancele la reserva de habitación de una mascota de otro owner.
 
 
 **Historia 3: Consultar información sobre la reserva de habitación para animales.**
@@ -40,7 +40,7 @@ Como owner, quiero poder consultar información sobre la reserva de habitación 
 
 **Escenario positivo**: Consultar información de una reserva de habitación y que se muestre toda la información importante para un owner.
 
-**Escenario negativo**: Consultar información de una reserva de habitación y no se muestre toda la información que debería o parte de ella.
+**Escenario negativo**: Que un owner consulte información de una reserva de habitación que no le pertenezca.
 
 
 **Historia 4: Modificar reserva de habitación en guardería.**
@@ -49,7 +49,7 @@ Como owner quiero poder modificar mi reserva de habitación en la guardería par
 
 **Escenario positivo**: Que el sistema modifique y almacene correctamente los datos de la reserva.
 
-**Escenario negativo**: Que el sistema no modifique mi reserva y se mantengan los datos iniciales.
+**Escenario negativo**: Que un owner modifique la reserva de guardería de otro owner.
 
 
 **Historia 5: Consultar animales que tienen reservada una habitación.**
@@ -58,7 +58,7 @@ Como administrador, quiero poder consultar qué animales tienen reservada una ha
 
 **Escenario positivo**: Acceder a los datos de las reservas y que estas muestren todas las reservas correspondientes a la consulta.
 
-**Escenario negativo**: Que la consulta no acceda al listado de las reservas o que no muestre todas las reservas de la base de datos.
+**Escenario negativo**: Que un usuario que no sea administrador acceda a dicha consulta.
 
 
 **Historia 6: Solicitar cita para la peluquería.**
@@ -76,7 +76,9 @@ Como owner, quiero poder cancelar una cita de peluquería para que si finalmente
 
 **Escenario positivo**: Cancelar una cita de peluquería y que esta se haya borrado de la base de datos, quedando disponible el horario para otros owners.
 
-**Escenario negativo**: Cancelar la reserva de una habitación y que esta no se haya borrado de la base de datos.
+**Escenario negativo**: Cancelar la reserva de una habitación una hora antes de la misma.
+
+**Escenario negativo**: Cancelar la reserva de una habitación después de que la fecha de la reserva haya pasado.
 
 
 **Historia 8: Modificar una cita de la peluquería.**
@@ -85,7 +87,7 @@ Como owner, quiero poder modificar mi cita en la peluquería para que la reserva
 
 **Escenario positivo**: Que el sistema modifique y almacene correctamente los datos de la reserva.
 
-**Escenario negativo**: Que el sistema no modifique mi reserva y se mantengan los datos iniciales.
+**Escenario negativo**: Modificar una cita media hora antes de esta.
 
 
 **Historia 9: Consultar información sobre las citas.**
@@ -94,7 +96,7 @@ Como owner, quiero poder consultar información sobre la citas de mis animales p
 
 **Escenario positivo**: Consultar información de una cita y que se muestre toda la información importante para un owner.
 
-**Escenario negativo**: Consultar información de una cita y que salte un error o no se muestre toda la información que debería o parte de ella.
+**Escenario negativo**: Consultar información de una cita de una mascota que no sea mía.
 
 
 **Historia 10: Consultar animales que tienen reservada una peluquería.**

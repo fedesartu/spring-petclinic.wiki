@@ -27,3 +27,74 @@ Subgrupo de Jose y Alonso - La adaptación al framework fue algo dificultosa al 
 Subgrupo de Enrique y Antonio - Por parte de nuestro subgrupo se ha trabajado bien, de manera independiente pero apoyándonos mutuamente. Uno de nosotros se encargó de la parte de implementación mientras que el otro se ha encargado de la parte de los tests. Así mismo, cuando ni entre los dos podíamos resolver algún problema, hemos acudido al resto del grupo y entre todos hemos sacado el trabajo adelante. En definitiva consideramos que se ha trabajado bien y poco a poco nos vamos adaptando al framework. Además algunos problemas se resolvieron en una tutoría con la tutora.
 
 Subgrupo de David, Federico e Ian - En nuestro grupo decidimos dividirnos el trabajo en base a user stories. Esto es, nuestras stories fueron asignadas a uno de nosotros tres, y esa persona se encargó de hacerlas realidad, tanto a nivel de modelo (tuvimos que hacer cambios en Trainer y Training), de servicio, de controlador, de vista y de testing. El trabajo fue distribuido de forma equitativa.  No surgieron inconvenientes mayores, y cualquier duda que le surgió a un integrante pudo ser resuelta dentro del subgrupo con la ayuda de los otros dos. Consideramos que el ritmo de trabajo fue bueno y constante, comenzando el desarrollo del sprint en fecha, haciendo que no se nos acumulara una gran carga de trabajo sobre el final del mismo. La comunicación dentro del subgrupo fue fluida y sin inconvenientes, que es una de las ventajas de habernos dividido en grupos de trabajo pequeños.
+
+
+**Historias de Usuario realizadas en este Sprint:**
+
+**Historia 1: Reserva de habitación en guardería.**
+
+Como owner quiero poder reservar una habitación en la guardería para que mi mascota reciba los cuidados necesarios cuando yo no esté disponible.
+
+
+**Historia 2: Cancelación de reserva de habitaciones de animales.**
+
+Como owner, quiero poder cancelar la reserva de habitación de mi mascota para que si finalmente no necesito dejar a mi mascota en la guardería no tenga que hacerlo.
+
+
+**Historia 3: Consultar información sobre la reserva de habitación para animales.**
+
+Como owner, quiero poder consultar información sobre la reserva de habitación de mi mascota para tener claro los detalles de la reserva.
+
+
+**Historia 4: Modificar reserva de habitación en guardería.**
+
+Como owner quiero poder modificar mi reserva de habitación en la guardería para poder cambiar las características en caso de que haya cambiado de opinión o surja algún imprevisto.
+
+**Historia 6: Solicitar cita para la peluquería.**
+
+Como owner, quiero poder solicitar cita para la peluquería para evitar colas a la hora de cortarle el pelo a mi mascota.
+
+
+**Historia 7: Cancelar una cita de peluquería.**
+
+Como owner, quiero poder cancelar una cita de peluquería para que si finalmente decido que no la quiero la hora de la cita quede libre.
+
+
+**Historia 9: Consultar información sobre las citas.**
+
+Como owner, quiero poder consultar información sobre la citas de mis animales para la peluquería para tener claro los detalles de las citas.
+
+
+**Historia 11: Reserva de entrenamiento.**
+
+Como owner, quiero poder reservar entrenamientos para poder entrenar a mi mascota en lugares especialmente diseñados para ello.
+
+
+**Historia 12: Cancelación de una reserva de entrenamiento.**
+
+Como owner, quiero poder cancelar una reserva de entrenamiento para dejar la reserva libre para otra persona
+
+
+**Historia 13: Actualizar reserva de un entrenamiento.**
+
+Como owner, quiero poder actualizar un entrenamiento para poder cambiar la pista del entrenamiento o incluso el entrenador en caso de que fuese necesario.
+
+
+**Historia 14: Consultar las reservas de entrenamientos de mis mascotas.**
+
+Como owner, quiero poder consultar qué reservas tengo hechas con mis animales  para tener un registro de las reservas que he realizado.
+
+
+**Historia 15: Creación de un entrenador.**
+
+Como administrador, quiero poder añadir nuevos entrenadores para poder tener guardados los entrenadores contratados.
+
+
+**Historia 16: Consultar entrenadores.**
+
+Como administrador, quiero listar los entrenadores para poder mostrar al público los datos de los entrenadores que están a su disposición.
+
+
+**Historia 17: Consultar las reservas de entrenamiento de mis mascotas.**
+
+Como administrador, quiero poder consultar qué reservas de entrenamientos se han hecho  para tener un registro de las reservas de entrenamientos que se han realizado.

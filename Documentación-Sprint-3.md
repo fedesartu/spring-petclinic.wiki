@@ -81,6 +81,11 @@ Como administrador, quiero poder borrar las valoraciones para evitar que haya va
 Como administrador, quiero poder crear cuidadores para guardar los cuidadores que contratemos.
 
 
+**Historia 24: Consultar cuidadores.**
+
+Como administrador, quiero poder consultar los cuidadores para observar los cuidadores disponibles en el sistema.
+
+
 **Historia 25: Borrar cuidadores.**
 
 Como administrador, quiero poder borrar a un cuidador para que cuidadores que ya no trabajan en la clínica puedan ser eliminados del sistema.

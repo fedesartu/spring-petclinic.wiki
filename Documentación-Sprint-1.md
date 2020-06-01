@@ -105,7 +105,7 @@ Como administrador, quiero poder listar las citas de peluquería de todas las ma
 
 **Escenario positivo**: Listar todas las citas de peluquería y que aparezcan todas.
 
-**Escenario negativo**: Listar todos los animales que tienen cita en la peluquería sin estar logueado como administrador.  
+**Escenario negativo**: Listar todas las citas de la peluquería sin estar logueado como administrador.  
 
 
 
@@ -176,7 +176,7 @@ Como administrador, quiero poder consultar qué reservas de entrenamientos se ha
 
 Como owner, quiero poder consultar todas las citas de peluquería de mis mascotas.
 
-**Escenario positivo**: Consultar las citas que tiene un animal y mostrarlas de forma correcta.
+**Escenario positivo**: Consultar las citas que tienen mis mascotas y mostrarlas de forma correcta.
 
 **Escenario negativo**: Intentar consultar las citas de una mascota de un owner distinto.
 

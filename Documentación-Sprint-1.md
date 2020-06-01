@@ -99,11 +99,11 @@ Como owner, quiero poder consultar información sobre la citas de mis animales p
 **Escenario negativo**: Consultar información de una cita de una mascota que no sea mía.
 
 
-**Historia 10: Consultar animales que tienen reservada una cita en la peluquería.**
+**Historia 10: Consultar todas las citas de la peluquería.**
 
-Como administrador, quiero poder listar los animales que tienen cita en la peluquería para tener un registro de las citas que se han solicitado.
+Como administrador, quiero poder listar las citas de peluquería de todas las mascotas para tener un registro de las citas que se han solicitado.
 
-**Escenario positivo**: Teniendo una cita en peluquería, que el sistema me muestre correctamente la mascota y horario de la cita.
+**Escenario positivo**: Listar todas las citas de peluquería y que aparezcan todas.
 
 **Escenario negativo**: Listar todos los animales que tienen cita en la peluquería sin estar logueado como administrador.  
 
@@ -172,9 +172,9 @@ Como administrador, quiero poder consultar qué reservas de entrenamientos se ha
 **Escenario negativo**: Consultar las reservas y que se observen las reservas que fueron canceladas u eliminadas.
 
 
-**Historia 18: Consultar citas que tiene un animal.**
+**Historia 18: Consultar citas de peluquería de un Owner.**
 
-Como owner, quiero poder consultar las citas de peluquería de una mascota para recopilar las citas asociadas al mismo.
+Como owner, quiero poder consultar todas las citas de peluquería de mis mascotas.
 
 **Escenario positivo**: Consultar las citas que tiene un animal y mostrarlas de forma correcta.
 

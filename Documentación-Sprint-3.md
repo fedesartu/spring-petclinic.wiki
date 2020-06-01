@@ -46,14 +46,14 @@ Como administrador, quiero poder consultar qué animales tienen reservada una ha
 Como owner, quiero poder modificar mi cita en la peluquería para que la reserva sea acorde a mis preferencias.
 
 
-**Historia 10: Consultar animales que tienen reservada una cita en la peluquería.**
+**Historia 10: Consultar todas las citas de la peluquería.**
 
-Como administrador, quiero poder listar los animales que tienen cita en la peluquería para tener un registro de las citas que se han solicitado.
+Como administrador, quiero poder listar las citas de peluquería de todas las mascotas para tener un registro de las citas que se han solicitado.
 
 
-**Historia 18: Consultar citas que tiene un animal.**
+**Historia 18: Consultar citas de peluquería de un Owner.**
 
-Como owner, quiero poder consultar las citas de peluquería de una mascota para recopilar las citas asociadas al mismo.
+Como owner, quiero poder consultar todas las citas de peluquería de mis mascotas.
 
 
 **Historia 19: Listar entrenamientos que tiene un entrenador.**
